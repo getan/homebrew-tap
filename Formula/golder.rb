@@ -5,21 +5,21 @@
 class Golder < Formula
   desc "Terminal AI coding agent in Go"
   homepage "https://github.com/getan/golder"
-  version "1.6.63"
+  version "1.6.64"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/getan/golder/releases/download/v1.6.63/golder_1.6.63_Darwin_x86_64.tar.gz"
-      sha256 "39458f48b454b0ca5a116c6da5f017fe30ceaba2498e025d016348d9b30a2c82"
+      url "https://github.com/getan/golder/releases/download/v1.6.64/golder_1.6.64_Darwin_x86_64.tar.gz"
+      sha256 "e9fd6317ba710003675329d1cb00af082b7e80176f60ad1b3f7f2d14385bb460"
 
       define_method(:install) do
         bin.install "golder"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/getan/golder/releases/download/v1.6.63/golder_1.6.63_Darwin_arm64.tar.gz"
-      sha256 "c9801c4626ee09bb948af400a8df65fbecc78204a6417b2fe65d34523e621772"
+      url "https://github.com/getan/golder/releases/download/v1.6.64/golder_1.6.64_Darwin_arm64.tar.gz"
+      sha256 "66510df3fb966ac53f68d294af152afff86a5f4a2168a1756404fb4aeff5f5a1"
 
       define_method(:install) do
         bin.install "golder"
@@ -29,15 +29,15 @@ class Golder < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getan/golder/releases/download/v1.6.63/golder_1.6.63_Linux_x86_64.tar.gz"
-      sha256 "30f6d56b19a0e91a902f57f287d414379c7c8af901a79f8f2e4a06368222f3f9"
+      url "https://github.com/getan/golder/releases/download/v1.6.64/golder_1.6.64_Linux_x86_64.tar.gz"
+      sha256 "698aba0e2b34071161446abde71379888af425bdef7e79ff5bda8029ea586e8f"
       define_method(:install) do
         bin.install "golder"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/getan/golder/releases/download/v1.6.63/golder_1.6.63_Linux_arm64.tar.gz"
-      sha256 "c5b181ebf06c527beeb2b3141bd35c899bcc308be22060bf86dfd112d99dccca"
+      url "https://github.com/getan/golder/releases/download/v1.6.64/golder_1.6.64_Linux_arm64.tar.gz"
+      sha256 "f0208cccdeadf5e7a934bd8d691bf7f4c57460d46262b310e0e501fd95a49a30"
       define_method(:install) do
         bin.install "golder"
       end
